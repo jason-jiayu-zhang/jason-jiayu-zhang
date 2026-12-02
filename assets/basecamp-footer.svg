@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 128" width="900" height="128" role="img" aria-label="Base Camp — Jason Jiayu Zhang">
+  <defs>
+    <clipPath id="basecamp-clip">
+      <rect x="0.5" y="0.5" width="899" height="127" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#basecamp-clip)">
+    <!-- Night sky card -->
+    <rect x="0" y="0" width="900" height="128" fill="#1c2035"/>
+
+    <!-- Subtle starlight -->
+    <circle cx="560" cy="24" r="1" fill="#eeebe2" opacity="0.45"/>
+    <circle cx="628" cy="38" r="0.8" fill="#95a0da" opacity="0.5"/>
+    <circle cx="705" cy="20" r="1.1" fill="#eeebe2" opacity="0.4"/>
+    <circle cx="788" cy="30" r="0.9" fill="#cfccbb" opacity="0.45"/>
+    <circle cx="842" cy="22" r="1.1" fill="#95a0da" opacity="0.5"/>
+
+    <!-- Exact Base Camp horizon & tent silhouette from jason.zhangjiayu.com -->
+    <g transform="translate(0 38) scale(0.625 0.75)">
+      <path d="M0 96C220 76 420 106 640 92S820 82 880 84L1010 84C1120 84 1240 70 1440 80L1440 120L0 120Z" fill="#262a48"/>
+      <path d="M1140 85L1195 30L1250 85Z" fill="#262a48"/>
+      <path d="M1186 85L1195 60L1204 85Z" fill="#cfccbb"/>
+    </g>
+
+    <!-- Left editorial content -->
+    <text x="44" y="38" fill="#95a0da" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" letter-spacing="2">BASE CAMP · ROPE UP</text>
+    <text x="44" y="68" fill="#eeebe2" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="14.5" font-style="italic">"To nurture others to fall in love with the art of making as I have fallen."</text>
+    <text x="44" y="98" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.5" opacity="0.78">JASON.ZHANGJIAYU.COM  ·  DAVIS, CA</text>
+  </g>
+
+  <!-- Card border -->
+  <rect x="0.5" y="0.5" width="899" height="127" rx="10" fill="none" stroke="#3d4268" stroke-width="1"/>
+</svg>

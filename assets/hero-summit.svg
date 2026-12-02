@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Jason Jiayu Zhang — Design Engineer">
+  <defs>
+    <linearGradient id="alpine-sky" x1="0" y1="0" x2="1" y2="0.85">
+      <stop offset="0%" stop-color="#1c2035"/>
+      <stop offset="48%" stop-color="#282d49"/>
+      <stop offset="78%" stop-color="#3d4268"/>
+      <stop offset="100%" stop-color="#646d9c"/>
+    </linearGradient>
+    <radialGradient id="peak-glow" cx="0.82" cy="0.22" r="0.55">
+      <stop offset="0%" stop-color="#95a0da" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#646d9c" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1c2035" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ridge-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1c2035" stop-opacity="0.96"/>
+      <stop offset="65%" stop-color="#1c2035" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#262a48" stop-opacity="0.94"/>
+    </linearGradient>
+    <clipPath id="hero-clip">
+      <rect x="0.5" y="0.5" width="899" height="279" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hero-clip)">
+    <!-- Sky ground -->
+    <rect x="0" y="0" width="900" height="280" fill="url(#alpine-sky)"/>
+    <rect x="0" y="0" width="900" height="280" fill="url(#peak-glow)"/>
+
+    <!-- Subtle starlight points -->
+    <circle cx="520" cy="44" r="1.1" fill="#eeebe2" opacity="0.45"/>
+    <circle cx="585" cy="72" r="0.9" fill="#95a0da" opacity="0.55"/>
+    <circle cx="642" cy="34" r="1.2" fill="#eeebe2" opacity="0.5"/>
+    <circle cx="818" cy="48" r="1" fill="#eeebe2" opacity="0.45"/>
+    <circle cx="854" cy="84" r="0.9" fill="#cfccbb" opacity="0.4"/>
+
+    <!-- Distant low range from portfolio hero -->
+    <g transform="translate(360 -42) scale(0.41)">
+      <path d="M0 780L0 690L90 650L170 668L260 590L330 628L420 572L520 640L600 606L660 780Z" fill="#4d5584" opacity="0.55"/>
+    </g>
+
+    <!-- Primary & secondary alpine peaks (exact jason.zhangjiayu.com geometry) -->
+    <g transform="translate(332 -36) scale(0.39)">
+      <g transform="translate(70 195)">
+        <path d="M560 780L760 352L790 360L812 420L730 780Z" fill="#a9afd8"/>
+        <path d="M790 360L900 470L980 780L730 780L812 420Z" fill="#5d669a"/>
+        <path d="M1066 100L1440 470L1440 780L1036 780L1006 620L1066 470L1036 330L1084 190Z" fill="#646d9c"/>
+        <path d="M640 780L1066 100L1088 190L1040 330L1070 470L1010 620L1040 780Z" fill="#c9cce6"/>
+        <path d="M1066 100L1181.2 214L1196 256L1150 230L1128 268L1100 232L1064 260L1062 256L1084 190Z" fill="#b9bde0"/>
+        <path d="M1066 100L973.3 248L996 236L1012 270L1040 226L1064 260L1088 190Z" fill="#eeebe2"/>
+        <!-- Summit flag anchored at (1066, 100) -->
+        <g transform="translate(1065 102) scale(0.75)">
+          <path d="M1 -64C2.04 -63.81 5.11 -63.21 7.21 -62.86C9.32 -62.51 11.45 -62.27 13.62 -61.92C15.79 -61.58 18.03 -61.25 20.26 -60.78C22.48 -60.3 24.76 -59.73 26.96 -59.07C29.16 -58.41 31.36 -57.58 33.45 -56.81C35.54 -56.03 38.49 -54.83 39.5 -54.43C38.49 -54.27 35.54 -53.81 33.45 -53.47C31.36 -53.14 29.16 -52.85 26.96 -52.4C24.76 -51.95 22.48 -51.41 20.26 -50.78C18.03 -50.14 15.79 -49.36 13.62 -48.59C11.45 -47.83 9.32 -46.96 7.21 -46.19C5.11 -45.43 2.04 -44.37 1 -44Z" fill="#eeebe2"/>
+          <rect x="0" y="-64" width="3" height="64" fill="#1c2035"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Soft left readability scrim -->
+    <rect x="0" y="0" width="540" height="280" fill="#1c2035" opacity="0.32"/>
+
+    <!-- Foreground dark ridge silhouette across bottom -->
+    <path d="M0 280L0 226L68 232L142 214L224 222L310 236L396 226L488 218L566 232L648 216L740 226L824 214L900 222L900 280Z" fill="url(#ridge-fade)"/>
+    <path d="M0 226L68 232L142 214L224 222L310 236L396 226L488 218L566 232L648 216L740 226L824 214L900 222" fill="none" stroke="#4d5584" stroke-width="1" opacity="0.65"/>
+
+    <!-- JJZ Monogram Logo (32x32 scaled to 24x24) -->
+    <g transform="translate(44 38) scale(0.75)">
+      <path d="M4.41905 0H8.07619V32H4.41905V0Z" fill="#eeebe2"/>
+      <path d="M9.75238 0H12.4952V7.31429H9.75238V0Z" fill="#95a0da"/>
+      <path d="M0 22.2476H2.74286V32H0V22.2476Z" fill="#eeebe2"/>
+      <path d="M14.1714 0H17.8286V32H14.1714V0Z" fill="#95a0da"/>
+      <path d="M19.5048 0H22.2476V7.31429H19.5048V0Z" fill="#eeebe2"/>
+      <path d="M9.75238 22.2476H12.4952V32H9.75238V22.2476Z" fill="#95a0da"/>
+      <path d="M23.9238 0H27.581V32H23.9238V0Z" fill="#eeebe2"/>
+      <path d="M29.2571 22.2476H32V32H29.2571V22.2476Z" fill="#eeebe2"/>
+    </g>
+
+    <!-- Mono eyebrow -->
+    <text x="80" y="54" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="2">SUMMIT · ELEV. 2,850 M · UC DAVIS</text>
+
+    <!-- Display name -->
+    <text x="44" y="114" fill="#eeebe2" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="38" font-weight="800" letter-spacing="-1.2">Jason Jiayu Zhang</text>
+
+    <!-- Role subtitle -->
+    <text x="44" y="146" fill="#95a0da" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="14.5" font-weight="600" letter-spacing="-0.1">Product Designer · Design Engineer · Figma Campus Leader</text>
+
+    <!-- Portfolio tagline -->
+    <text x="44" y="180" fill="#cfccbb" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="15" font-style="italic" opacity="0.92">To discover every peak of design.</text>
+
+    <!-- Bottom mono strip inside the ridge -->
+    <text x="44" y="256" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.6" opacity="0.88">SHIPPING FOR 65,000+ USERS  ·  "YOU CAN JUST MAKE THINGS."</text>
+    <text x="856" y="256" text-anchor="end" fill="#95a0da" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4" opacity="0.9">JASON.ZHANGJIAYU.COM ↗</text>
+  </g>
+
+  <!-- Card border -->
+  <rect x="0.5" y="0.5" width="899" height="279" rx="10" fill="none" stroke="#4d5584" stroke-width="1"/>
+</svg>

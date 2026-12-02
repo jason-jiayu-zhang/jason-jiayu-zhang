@@ -1,0 +1,41 @@
+name: Update Fimanu 365-Day Heatmap
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'scripts/generate-fimanu-heatmap.mjs'
+
+permissions:
+  contents: write
+
+jobs:
+  update-heatmap:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate Fimanu 365-day heatmap SVG
+        run: node scripts/generate-fimanu-heatmap.mjs
+
+      - name: Commit updated heatmap if changed
+        run: |
+          if git diff --quiet assets/fimanu-heatmap.svg; then
+            echo "No heatmap changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/fimanu-heatmap.svg
+          git commit -m "chore: update fimanu 365-day heatmap"
+          git push
