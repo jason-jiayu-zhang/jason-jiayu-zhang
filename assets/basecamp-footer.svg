@@ -34,9 +34,9 @@
       <path d="M1186 88L1200 54L1214 88Z" fill="#eeebe2"/>
     </g>
 
-    <!-- Editorial quote & location (high contrast) -->
-    <text x="44" y="48" fill="#eeebe2" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="15" font-style="italic">"To nurture others to fall in love with the art of making as I have fallen."</text>
-    <text x="44" y="78" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4" opacity="0.92">BASE CAMP  ·  JASON.ZHANGJIAYU.COM  ·  DAVIS, CA</text>
+    <!-- Editorial quote & quiet attribution -->
+    <text x="44" y="50" fill="#eeebe2" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="15" font-style="italic">"To nurture others to fall in love with the art of making as I have fallen."</text>
+    <text x="44" y="76" fill="#cfccbb" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="500" opacity="0.88">jason.zhangjiayu.com · Davis, CA</text>
   </g>
 
   <!-- Card border -->

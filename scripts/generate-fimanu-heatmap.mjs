@@ -171,9 +171,9 @@ function renderSvg(data) {
     { row: 5, text: 'Fri' },
   ];
 
-  const statsText = `${totalEdits.toLocaleString('en-US')} EDITS  ·  ${activeDays} ACTIVE DAYS  ·  ${filesCount} FILES`;
+  const statsText = `${totalEdits.toLocaleString('en-US')} edits · ${activeDays} active days · ${filesCount} files`;
 
-  const legendStartX = 762;
+  const legendStartX = 760;
   const legendY = 191;
   const legendSwatches = PALETTE.levels
     .map(
@@ -182,7 +182,9 @@ function renderSvg(data) {
     )
     .join('\n');
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Jason Zhang 365-Day Figma Activity Heatmap (${totalEdits.toLocaleString('en-US')} edits across ${activeDays} active days)">
+  const sansFont = "'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif";
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Jason Zhang Figma Activity (${totalEdits.toLocaleString('en-US')} edits across ${activeDays} active days)">
   <defs>
     <clipPath id="heatmap-clip">
       <rect x="0.5" y="0.5" width="899" height="219" rx="10"/>
@@ -197,8 +199,8 @@ function renderSvg(data) {
     <path d="M560 54L640 22L694 40L752 12L818 38L862 24L900 42L900 54Z" fill="${PALETTE.peri}" opacity="0.08"/>
 
     <!-- Header bar -->
-    <text x="32" y="38" fill="${PALETTE.cream}" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="16" font-weight="700" letter-spacing="-0.2">365-Day Figma Activity</text>
-    <text x="868" y="37" text-anchor="end" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2" opacity="0.95">${escapeXml(statsText)}</text>
+    <text x="32" y="37" fill="${PALETTE.cream}" font-family="${sansFont}" font-size="16" font-weight="700" letter-spacing="-0.2">Figma Activity</text>
+    <text x="868" y="36" text-anchor="end" fill="${PALETTE.sand}" font-family="${sansFont}" font-size="11.5" font-weight="500" opacity="0.92">${escapeXml(statsText)}</text>
 
     <!-- Header divider -->
     <line x1="32" y1="53" x2="868" y2="53" stroke="${PALETTE.divider}" stroke-width="1" opacity="0.7"/>
@@ -207,7 +209,7 @@ function renderSvg(data) {
 ${monthLabels
   .map(
     (m) =>
-      `    <text x="${m.x}" y="73" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.88">${escapeXml(m.label)}</text>`
+      `    <text x="${m.x}" y="73" fill="${PALETTE.sand}" font-family="${sansFont}" font-size="10.5" font-weight="500" opacity="0.86">${escapeXml(m.label)}</text>`
   )
   .join('\n')}
 
@@ -215,7 +217,7 @@ ${monthLabels
 ${weekdayLabels
   .map(
     (w) =>
-      `    <text x="${(gridX - 8).toFixed(1)}" y="${(gridY + w.row * step + 9.2).toFixed(1)}" text-anchor="end" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.86">${w.text}</text>`
+      `    <text x="${(gridX - 8).toFixed(1)}" y="${(gridY + w.row * step + 9.2).toFixed(1)}" text-anchor="end" fill="${PALETTE.sand}" font-family="${sansFont}" font-size="10" font-weight="500" opacity="0.82">${w.text}</text>`
   )
   .join('\n')}
 
@@ -224,11 +226,11 @@ ${weekdayLabels
 ${cellElements.join('\n')}
     </g>
 
-    <!-- Footer meta & legend -->
-    <text x="32" y="200" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.2" opacity="0.88">FIMANU.COM/JASON  ·  UPDATED ${escapeXml(todayStr)}  ·  CLICK TO EXPLORE ↗</text>
-    <text x="${legendStartX + 28}" y="200" text-anchor="end" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.86">Less</text>
+    <!-- Footer & legend -->
+    <text x="32" y="200" fill="${PALETTE.sand}" font-family="${sansFont}" font-size="11" font-weight="500" opacity="0.82">fimanu.com/jason</text>
+    <text x="${legendStartX + 28}" y="200" text-anchor="end" fill="${PALETTE.sand}" font-family="${sansFont}" font-size="10.5" font-weight="500" opacity="0.84">Less</text>
 ${legendSwatches}
-    <text x="${legendStartX + 108}" y="200" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.86">More</text>
+    <text x="${legendStartX + 108}" y="200" fill="${PALETTE.sand}" font-family="${sansFont}" font-size="10.5" font-weight="500" opacity="0.84">More</text>
   </g>
 
   <!-- Card border -->

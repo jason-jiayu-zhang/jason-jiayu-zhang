@@ -67,8 +67,8 @@
     <path d="M0 280L0 226L68 232L142 214L224 222L310 236L396 226L488 218L566 232L648 216L740 226L824 214L900 222L900 280Z" fill="url(#ridge-fade)"/>
     <path d="M0 226L68 232L142 214L224 222L310 236L396 226L488 218L566 232L648 216L740 226L824 214L900 222" fill="none" stroke="#646d9c" stroke-width="1" opacity="0.55"/>
 
-    <!-- JJZ Monogram Logo (32x32 scaled to 24x24) -->
-    <g transform="translate(44 38) scale(0.75)">
+    <!-- JJZ Monogram Logo (32x32 scaled to 26x26) -->
+    <g transform="translate(44 40) scale(0.82)">
       <path d="M4.41905 0H8.07619V32H4.41905V0Z" fill="#eeebe2"/>
       <path d="M9.75238 0H12.4952V7.31429H9.75238V0Z" fill="#95a0da"/>
       <path d="M0 22.2476H2.74286V32H0V22.2476Z" fill="#eeebe2"/>
@@ -79,21 +79,17 @@
       <path d="M29.2571 22.2476H32V32H29.2571V22.2476Z" fill="#eeebe2"/>
     </g>
 
-    <!-- Grounded identity line -->
-    <text x="80" y="54" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.8">DESIGN ENGINEER · UC DAVIS</text>
-
     <!-- Display name -->
-    <text x="44" y="114" fill="#eeebe2" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="38" font-weight="800" letter-spacing="-1.1">Jason Jiayu Zhang</text>
+    <text x="44" y="118" fill="#eeebe2" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="38" font-weight="800" letter-spacing="-1.1">Jason Jiayu Zhang</text>
 
     <!-- Role subtitle -->
-    <text x="44" y="146" fill="#c9cce6" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="14.5" font-weight="600" letter-spacing="-0.1">Product Designer · Design Engineer · Figma Campus Leader</text>
+    <text x="44" y="150" fill="#c9cce6" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="14.5" font-weight="600" letter-spacing="-0.1">Product Designer · Design Engineer · Figma Campus Leader</text>
 
     <!-- Portfolio tagline -->
-    <text x="44" y="180" fill="#eeebe2" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="15" font-style="italic" opacity="0.90">To discover every peak of design.</text>
+    <text x="44" y="184" fill="#eeebe2" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="15" font-style="italic" opacity="0.90">To discover every peak of design.</text>
 
-    <!-- Bottom bar inside the dark ridge (high contrast) -->
-    <text x="44" y="256" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4" opacity="0.95">SHIPPING FOR 65,000+ USERS  ·  "YOU CAN JUST MAKE THINGS."</text>
-    <text x="856" y="256" text-anchor="end" fill="#eeebe2" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2" opacity="0.95">JASON.ZHANGJIAYU.COM ↗</text>
+    <!-- Quiet portfolio link affordance -->
+    <text x="856" y="256" text-anchor="end" fill="#eeebe2" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" opacity="0.90">jason.zhangjiayu.com ↗</text>
   </g>
 
   <!-- Card border -->
