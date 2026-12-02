@@ -42,21 +42,6 @@ Product designer, design engineer, and manager shipping products for over **65,0
 | :--- | :--- | :--- |
 | **[Cattlelog](https://daviscattlelog.com)**<br>[Case Study](https://jason.zhangjiayu.com/case-studies/cattlelog) | **15,000+ QAU**<br>65,000+ cumulative | **Product Designer &amp; Frontend Engineer** @ AggieWorks — UC Davis course &amp; professor catalog. Built the design system, branding, frontend (React, TypeScript, Tailwind CSS, Vite), and [cattlelog-design-skill](https://github.com/jason-jiayu-zhang/cattlelog-design-skill). |
 | **[Fimanu](https://fimanu.com)**<br>[Case Study](https://jason.zhangjiayu.com/case-studies/fimanu) · [Repo](https://github.com/jason-jiayu-zhang/figma-tracker) | **Full-Stack**<br>Solo product | **Solo Designer &amp; Builder** — Embeddable Figma activity heatmaps, streaks, and breakdowns powered by Figma OAuth &amp; version history (React 19, TypeScript, Tailwind CSS, Node.js, Supabase, Figma API). |
-| **[Product Space](https://jason.zhangjiayu.com/case-studies/product-space)** | **100+ Fellows** | **Vice President of Design** @ UC Davis Product Space — Led design curriculum, critiques, and fellow mentorship. |
-| **[Spot](https://jason.zhangjiayu.com/case-studies/spot)** | **1st Place** | **24-Hour Pitch Winner** — Campus study-spot finder designed and pitched under sprint constraints. |
-
----
-
-### The Logbook
-
-| Period | Role | Organization |
-| :--- | :--- | :--- |
-| Jan 2026 – Present | **Solo Designer &amp; Builder** | Fimanu |
-| Sep 2025 – Present | **Design Advisor** | Formula Racing @ UC Davis |
-| Jul 2025 – Present | **Figma Campus Leader** | Figma @ UC Davis |
-| Mar 2025 – Present | **Product Designer &amp; Frontend Engineer** | Cattlelog (AggieWorks) |
-| Apr 2025 – Jul 2026 | **Design Advisor** | Computer Science Tutoring Center @ UC Davis |
-| Oct 2025 – Jan 2026 | **Vice President of Design** | Product Space @ UC Davis |
 
 ---
 
