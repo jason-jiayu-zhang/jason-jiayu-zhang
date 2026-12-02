@@ -1,34 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 128" width="900" height="128" role="img" aria-label="Base Camp — Jason Jiayu Zhang">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 112" width="900" height="112" role="img" aria-label="Base Camp — Jason Jiayu Zhang">
   <defs>
+    <linearGradient id="basecamp-sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c2035"/>
+      <stop offset="65%" stop-color="#222742"/>
+      <stop offset="100%" stop-color="#2c3254"/>
+    </linearGradient>
+    <radialGradient id="tent-glow" cx="0.835" cy="0.72" r="0.16">
+      <stop offset="0%" stop-color="#eeebe2" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#cfccbb" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#1c2035" stop-opacity="0"/>
+    </radialGradient>
     <clipPath id="basecamp-clip">
-      <rect x="0.5" y="0.5" width="899" height="127" rx="10"/>
+      <rect x="0.5" y="0.5" width="899" height="111" rx="10"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#basecamp-clip)">
-    <!-- Night sky card -->
-    <rect x="0" y="0" width="900" height="128" fill="#1c2035"/>
+    <!-- Dusk-to-night sky -->
+    <rect x="0" y="0" width="900" height="112" fill="url(#basecamp-sky)"/>
+    <rect x="0" y="0" width="900" height="112" fill="url(#tent-glow)"/>
 
     <!-- Subtle starlight -->
-    <circle cx="560" cy="24" r="1" fill="#eeebe2" opacity="0.45"/>
-    <circle cx="628" cy="38" r="0.8" fill="#95a0da" opacity="0.5"/>
-    <circle cx="705" cy="20" r="1.1" fill="#eeebe2" opacity="0.4"/>
-    <circle cx="788" cy="30" r="0.9" fill="#cfccbb" opacity="0.45"/>
-    <circle cx="842" cy="22" r="1.1" fill="#95a0da" opacity="0.5"/>
+    <circle cx="590" cy="24" r="1" fill="#eeebe2" opacity="0.45"/>
+    <circle cx="655" cy="34" r="0.9" fill="#c9cce6" opacity="0.5"/>
+    <circle cx="722" cy="18" r="1.1" fill="#eeebe2" opacity="0.42"/>
+    <circle cx="808" cy="28" r="0.9" fill="#cfccbb" opacity="0.48"/>
+    <circle cx="852" cy="20" r="1.1" fill="#95a0da" opacity="0.52"/>
 
-    <!-- Exact Base Camp horizon & tent silhouette from jason.zhangjiayu.com -->
-    <g transform="translate(0 38) scale(0.625 0.75)">
-      <path d="M0 96C220 76 420 106 640 92S820 82 880 84L1010 84C1120 84 1240 70 1440 80L1440 120L0 120Z" fill="#262a48"/>
-      <path d="M1140 85L1195 30L1250 85Z" fill="#262a48"/>
-      <path d="M1186 85L1195 60L1204 85Z" fill="#cfccbb"/>
+    <!-- Grounded Base Camp horizon & tent silhouette from jason.zhangjiayu.com -->
+    <g transform="translate(0 16) scale(0.625 0.80)">
+      <path d="M0 96C220 76 420 106 640 92S820 82 880 84L1010 84C1120 84 1240 70 1440 80L1440 120L0 120Z" fill="#2c3254"/>
+      <path d="M1125 88L1200 18L1275 88Z" fill="#262a48" stroke="#4d5584" stroke-width="1.5"/>
+      <path d="M1186 88L1200 54L1214 88Z" fill="#eeebe2"/>
     </g>
 
-    <!-- Left editorial content -->
-    <text x="44" y="38" fill="#95a0da" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" letter-spacing="2">BASE CAMP · ROPE UP</text>
-    <text x="44" y="68" fill="#eeebe2" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="14.5" font-style="italic">"To nurture others to fall in love with the art of making as I have fallen."</text>
-    <text x="44" y="98" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.5" opacity="0.78">JASON.ZHANGJIAYU.COM  ·  DAVIS, CA</text>
+    <!-- Editorial quote & location (high contrast) -->
+    <text x="44" y="48" fill="#eeebe2" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="15" font-style="italic">"To nurture others to fall in love with the art of making as I have fallen."</text>
+    <text x="44" y="78" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4" opacity="0.92">BASE CAMP  ·  JASON.ZHANGJIAYU.COM  ·  DAVIS, CA</text>
   </g>
 
   <!-- Card border -->
-  <rect x="0.5" y="0.5" width="899" height="127" rx="10" fill="none" stroke="#3d4268" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="111" rx="10" fill="none" stroke="#4d5584" stroke-width="1"/>
 </svg>

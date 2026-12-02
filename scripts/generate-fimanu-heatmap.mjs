@@ -125,7 +125,7 @@ function renderSvg(data) {
   const gridX = Math.round(((900 - 34 - gridWidth) / 2 + 22) * 10) / 10; // balanced left gutter for weekday labels
   const gridY = 82;
 
-  // Month labels above columns where a new month begins
+  // Month labels above columns where a new month begins (avoid crowding trailing month)
   const monthLabels = [];
   let lastMonth = -1;
   let lastLabelCol = -10;
@@ -135,7 +135,7 @@ function renderSvg(data) {
     const slot = startDow + i;
     const col = Math.floor(slot / 7);
     if (month !== lastMonth) {
-      if (col - lastLabelCol >= 3) {
+      if (col - lastLabelCol >= 4 && col <= numWeeks - 3) {
         monthLabels.push({
           x: (gridX + col * step).toFixed(1),
           label: MONTH_NAMES[month],
@@ -194,21 +194,20 @@ function renderSvg(data) {
     <rect x="0" y="0" width="900" height="220" fill="${PALETTE.cardBg}"/>
 
     <!-- Subtle top-right alpine ridge accent -->
-    <path d="M560 58L640 24L694 44L752 14L818 42L862 26L900 46L900 58Z" fill="${PALETTE.peri}" opacity="0.08"/>
+    <path d="M560 54L640 22L694 40L752 12L818 38L862 24L900 42L900 54Z" fill="${PALETTE.peri}" opacity="0.08"/>
 
     <!-- Header bar -->
-    <text x="32" y="25" fill="${PALETTE.peri}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.8">FIMANU.COM · FIGMA ACTIVITY</text>
-    <text x="32" y="45" fill="${PALETTE.cream}" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="16" font-weight="700" letter-spacing="-0.2">365-Day Design Heatmap</text>
-    <text x="868" y="44" text-anchor="end" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2" opacity="0.92">${escapeXml(statsText)}</text>
+    <text x="32" y="38" fill="${PALETTE.cream}" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="16" font-weight="700" letter-spacing="-0.2">365-Day Figma Activity</text>
+    <text x="868" y="37" text-anchor="end" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2" opacity="0.95">${escapeXml(statsText)}</text>
 
     <!-- Header divider -->
-    <line x1="32" y1="57" x2="868" y2="57" stroke="${PALETTE.divider}" stroke-width="1" opacity="0.65"/>
+    <line x1="32" y1="53" x2="868" y2="53" stroke="${PALETTE.divider}" stroke-width="1" opacity="0.7"/>
 
     <!-- Month labels -->
 ${monthLabels
   .map(
     (m) =>
-      `    <text x="${m.x}" y="74" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.78">${escapeXml(m.label)}</text>`
+      `    <text x="${m.x}" y="73" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.88">${escapeXml(m.label)}</text>`
   )
   .join('\n')}
 
@@ -216,7 +215,7 @@ ${monthLabels
 ${weekdayLabels
   .map(
     (w) =>
-      `    <text x="${(gridX - 8).toFixed(1)}" y="${(gridY + w.row * step + 9.2).toFixed(1)}" text-anchor="end" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.68">${w.text}</text>`
+      `    <text x="${(gridX - 8).toFixed(1)}" y="${(gridY + w.row * step + 9.2).toFixed(1)}" text-anchor="end" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.86">${w.text}</text>`
   )
   .join('\n')}
 
@@ -226,10 +225,10 @@ ${cellElements.join('\n')}
     </g>
 
     <!-- Footer meta & legend -->
-    <text x="32" y="200" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.2" opacity="0.68">SYNCED VIA FIMANU.COM  ·  UPDATED ${escapeXml(todayStr)}</text>
-    <text x="${legendStartX + 28}" y="200" text-anchor="end" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.68">Less</text>
+    <text x="32" y="200" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.2" opacity="0.88">FIMANU.COM/JASON  ·  UPDATED ${escapeXml(todayStr)}  ·  CLICK TO EXPLORE ↗</text>
+    <text x="${legendStartX + 28}" y="200" text-anchor="end" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.86">Less</text>
 ${legendSwatches}
-    <text x="${legendStartX + 108}" y="200" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.68">More</text>
+    <text x="${legendStartX + 108}" y="200" fill="${PALETTE.sand}" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.86">More</text>
   </g>
 
   <!-- Card border -->

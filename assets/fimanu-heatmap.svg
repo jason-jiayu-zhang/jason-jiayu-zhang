@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Jason Zhang 365-Day Figma Activity Heatmap (1,412 edits across 264 active days)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Jason Zhang 365-Day Figma Activity Heatmap (1,414 edits across 264 active days)">
   <defs>
     <clipPath id="heatmap-clip">
       <rect x="0.5" y="0.5" width="899" height="219" rx="10"/>
@@ -10,35 +10,33 @@
     <rect x="0" y="0" width="900" height="220" fill="#1c2035"/>
 
     <!-- Subtle top-right alpine ridge accent -->
-    <path d="M560 58L640 24L694 44L752 14L818 42L862 26L900 46L900 58Z" fill="#95a0da" opacity="0.08"/>
+    <path d="M560 54L640 22L694 40L752 12L818 38L862 24L900 42L900 54Z" fill="#95a0da" opacity="0.08"/>
 
     <!-- Header bar -->
-    <text x="32" y="25" fill="#95a0da" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.8">FIMANU.COM · FIGMA ACTIVITY</text>
-    <text x="32" y="45" fill="#eeebe2" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="16" font-weight="700" letter-spacing="-0.2">365-Day Design Heatmap</text>
-    <text x="868" y="44" text-anchor="end" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2" opacity="0.92">1,412 EDITS  ·  264 ACTIVE DAYS  ·  7 FILES</text>
+    <text x="32" y="38" fill="#eeebe2" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="16" font-weight="700" letter-spacing="-0.2">365-Day Figma Activity</text>
+    <text x="868" y="37" text-anchor="end" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2" opacity="0.95">1,414 EDITS  ·  264 ACTIVE DAYS  ·  7 FILES</text>
 
     <!-- Header divider -->
-    <line x1="32" y1="57" x2="868" y2="57" stroke="#3d4268" stroke-width="1" opacity="0.65"/>
+    <line x1="32" y1="53" x2="868" y2="53" stroke="#3d4268" stroke-width="1" opacity="0.7"/>
 
     <!-- Month labels -->
-    <text x="59.1" y="74" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.78">Dec</text>
-    <text x="119.1" y="74" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.78">Jan</text>
-    <text x="194.1" y="74" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.78">Feb</text>
-    <text x="254.1" y="74" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.78">Mar</text>
-    <text x="314.1" y="74" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.78">Apr</text>
-    <text x="374.1" y="74" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.78">May</text>
-    <text x="449.1" y="74" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.78">Jun</text>
-    <text x="509.1" y="74" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.78">Jul</text>
-    <text x="569.1" y="74" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.78">Aug</text>
-    <text x="644.1" y="74" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.78">Sep</text>
-    <text x="704.1" y="74" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.78">Oct</text>
-    <text x="779.1" y="74" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.78">Nov</text>
-    <text x="839.1" y="74" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.78">Dec</text>
+    <text x="59.1" y="73" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.88">Dec</text>
+    <text x="119.1" y="73" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.88">Jan</text>
+    <text x="194.1" y="73" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.88">Feb</text>
+    <text x="254.1" y="73" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.88">Mar</text>
+    <text x="314.1" y="73" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.88">Apr</text>
+    <text x="374.1" y="73" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.88">May</text>
+    <text x="449.1" y="73" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.88">Jun</text>
+    <text x="509.1" y="73" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.88">Jul</text>
+    <text x="569.1" y="73" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.88">Aug</text>
+    <text x="644.1" y="73" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.88">Sep</text>
+    <text x="704.1" y="73" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.88">Oct</text>
+    <text x="779.1" y="73" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.88">Nov</text>
 
     <!-- Weekday labels -->
-    <text x="51.1" y="106.2" text-anchor="end" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.68">Mon</text>
-    <text x="51.1" y="136.2" text-anchor="end" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.68">Wed</text>
-    <text x="51.1" y="166.2" text-anchor="end" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.68">Fri</text>
+    <text x="51.1" y="106.2" text-anchor="end" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.86">Mon</text>
+    <text x="51.1" y="136.2" text-anchor="end" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.86">Wed</text>
+    <text x="51.1" y="166.2" text-anchor="end" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.86">Fri</text>
 
     <!-- 365-Day Heatmap Cells -->
     <g>
@@ -406,18 +404,18 @@
       <rect x="824.1" y="172.0" width="11.8" height="11.8" rx="2.4" fill="#4d5584"><title>2026-11-28: 1 edit</title></rect>
       <rect x="839.1" y="82.0" width="11.8" height="11.8" rx="2.4" fill="#646d9c"><title>2026-11-29: 3 edits</title></rect>
       <rect x="839.1" y="97.0" width="11.8" height="11.8" rx="2.4" fill="#646d9c"><title>2026-11-30: 3 edits</title></rect>
-      <rect x="839.1" y="112.0" width="11.8" height="11.8" rx="2.4" fill="#646d9c"><title>2026-12-01: 3 edits</title></rect>
+      <rect x="839.1" y="112.0" width="11.8" height="11.8" rx="2.4" fill="#95a0da"><title>2026-12-01: 5 edits</title></rect>
     </g>
 
     <!-- Footer meta & legend -->
-    <text x="32" y="200" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.2" opacity="0.68">SYNCED VIA FIMANU.COM  ·  UPDATED 2026-12-01</text>
-    <text x="790" y="200" text-anchor="end" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.68">Less</text>
+    <text x="32" y="200" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.2" opacity="0.88">FIMANU.COM/JASON  ·  UPDATED 2026-12-01  ·  CLICK TO EXPLORE ↗</text>
+    <text x="790" y="200" text-anchor="end" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.86">Less</text>
     <rect x="796.0" y="191" width="10" height="10" rx="2" fill="#282d49"/>
     <rect x="810.0" y="191" width="10" height="10" rx="2" fill="#4d5584"/>
     <rect x="824.0" y="191" width="10" height="10" rx="2" fill="#646d9c"/>
     <rect x="838.0" y="191" width="10" height="10" rx="2" fill="#95a0da"/>
     <rect x="852.0" y="191" width="10" height="10" rx="2" fill="#eeebe2"/>
-    <text x="870" y="200" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.68">More</text>
+    <text x="870" y="200" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" opacity="0.86">More</text>
   </g>
 
   <!-- Card border -->

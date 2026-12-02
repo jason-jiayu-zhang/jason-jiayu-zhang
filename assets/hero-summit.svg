@@ -1,20 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Jason Jiayu Zhang — Design Engineer">
   <defs>
-    <linearGradient id="alpine-sky" x1="0" y1="0" x2="1" y2="0.85">
+    <linearGradient id="alpine-sky" x1="0" y1="0.15" x2="1" y2="0.65">
       <stop offset="0%" stop-color="#1c2035"/>
-      <stop offset="48%" stop-color="#282d49"/>
-      <stop offset="78%" stop-color="#3d4268"/>
-      <stop offset="100%" stop-color="#646d9c"/>
+      <stop offset="42%" stop-color="#2c3254"/>
+      <stop offset="72%" stop-color="#4d5584"/>
+      <stop offset="100%" stop-color="#838dc8"/>
     </linearGradient>
-    <radialGradient id="peak-glow" cx="0.82" cy="0.22" r="0.55">
-      <stop offset="0%" stop-color="#95a0da" stop-opacity="0.34"/>
-      <stop offset="65%" stop-color="#646d9c" stop-opacity="0.10"/>
+    <radialGradient id="peak-glow" cx="0.80" cy="0.22" r="0.52">
+      <stop offset="0%" stop-color="#95a0da" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#646d9c" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#1c2035" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="left-scrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1c2035" stop-opacity="0.82"/>
+      <stop offset="45%" stop-color="#1c2035" stop-opacity="0.42"/>
+      <stop offset="70%" stop-color="#1c2035" stop-opacity="0"/>
+    </linearGradient>
     <linearGradient id="ridge-fade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#1c2035" stop-opacity="0.96"/>
-      <stop offset="65%" stop-color="#1c2035" stop-opacity="0.86"/>
-      <stop offset="100%" stop-color="#262a48" stop-opacity="0.94"/>
+      <stop offset="0%" stop-color="#1c2035" stop-opacity="0.98"/>
+      <stop offset="65%" stop-color="#1c2035" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#262a48" stop-opacity="0.96"/>
     </linearGradient>
     <clipPath id="hero-clip">
       <rect x="0.5" y="0.5" width="899" height="279" rx="10"/>
@@ -22,20 +27,20 @@
   </defs>
 
   <g clip-path="url(#hero-clip)">
-    <!-- Sky ground -->
+    <!-- Continuous alpine sky -->
     <rect x="0" y="0" width="900" height="280" fill="url(#alpine-sky)"/>
     <rect x="0" y="0" width="900" height="280" fill="url(#peak-glow)"/>
 
-    <!-- Subtle starlight points -->
-    <circle cx="520" cy="44" r="1.1" fill="#eeebe2" opacity="0.45"/>
-    <circle cx="585" cy="72" r="0.9" fill="#95a0da" opacity="0.55"/>
-    <circle cx="642" cy="34" r="1.2" fill="#eeebe2" opacity="0.5"/>
-    <circle cx="818" cy="48" r="1" fill="#eeebe2" opacity="0.45"/>
-    <circle cx="854" cy="84" r="0.9" fill="#cfccbb" opacity="0.4"/>
+    <!-- Subtle starlight -->
+    <circle cx="518" cy="42" r="1.1" fill="#eeebe2" opacity="0.48"/>
+    <circle cx="584" cy="70" r="0.9" fill="#c9cce6" opacity="0.55"/>
+    <circle cx="642" cy="34" r="1.2" fill="#eeebe2" opacity="0.52"/>
+    <circle cx="818" cy="46" r="1" fill="#eeebe2" opacity="0.48"/>
+    <circle cx="854" cy="82" r="0.9" fill="#eeebe2" opacity="0.42"/>
 
     <!-- Distant low range from portfolio hero -->
     <g transform="translate(360 -42) scale(0.41)">
-      <path d="M0 780L0 690L90 650L170 668L260 590L330 628L420 572L520 640L600 606L660 780Z" fill="#4d5584" opacity="0.55"/>
+      <path d="M0 780L0 690L90 650L170 668L260 590L330 628L420 572L520 640L600 606L660 780Z" fill="#5d669a" opacity="0.55"/>
     </g>
 
     <!-- Primary & secondary alpine peaks (exact jason.zhangjiayu.com geometry) -->
@@ -55,12 +60,12 @@
       </g>
     </g>
 
-    <!-- Soft left readability scrim -->
-    <rect x="0" y="0" width="540" height="280" fill="#1c2035" opacity="0.32"/>
+    <!-- Seamless gradient scrim for left typography legibility -->
+    <rect x="0" y="0" width="900" height="280" fill="url(#left-scrim)"/>
 
     <!-- Foreground dark ridge silhouette across bottom -->
     <path d="M0 280L0 226L68 232L142 214L224 222L310 236L396 226L488 218L566 232L648 216L740 226L824 214L900 222L900 280Z" fill="url(#ridge-fade)"/>
-    <path d="M0 226L68 232L142 214L224 222L310 236L396 226L488 218L566 232L648 216L740 226L824 214L900 222" fill="none" stroke="#4d5584" stroke-width="1" opacity="0.65"/>
+    <path d="M0 226L68 232L142 214L224 222L310 236L396 226L488 218L566 232L648 216L740 226L824 214L900 222" fill="none" stroke="#646d9c" stroke-width="1" opacity="0.55"/>
 
     <!-- JJZ Monogram Logo (32x32 scaled to 24x24) -->
     <g transform="translate(44 38) scale(0.75)">
@@ -74,21 +79,21 @@
       <path d="M29.2571 22.2476H32V32H29.2571V22.2476Z" fill="#eeebe2"/>
     </g>
 
-    <!-- Mono eyebrow -->
-    <text x="80" y="54" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="2">SUMMIT · ELEV. 2,850 M · UC DAVIS</text>
+    <!-- Grounded identity line -->
+    <text x="80" y="54" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.8">DESIGN ENGINEER · UC DAVIS</text>
 
     <!-- Display name -->
-    <text x="44" y="114" fill="#eeebe2" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="38" font-weight="800" letter-spacing="-1.2">Jason Jiayu Zhang</text>
+    <text x="44" y="114" fill="#eeebe2" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="38" font-weight="800" letter-spacing="-1.1">Jason Jiayu Zhang</text>
 
     <!-- Role subtitle -->
-    <text x="44" y="146" fill="#95a0da" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="14.5" font-weight="600" letter-spacing="-0.1">Product Designer · Design Engineer · Figma Campus Leader</text>
+    <text x="44" y="146" fill="#c9cce6" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="14.5" font-weight="600" letter-spacing="-0.1">Product Designer · Design Engineer · Figma Campus Leader</text>
 
     <!-- Portfolio tagline -->
-    <text x="44" y="180" fill="#cfccbb" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="15" font-style="italic" opacity="0.92">To discover every peak of design.</text>
+    <text x="44" y="180" fill="#eeebe2" font-family="'Satoshi', -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="15" font-style="italic" opacity="0.90">To discover every peak of design.</text>
 
-    <!-- Bottom mono strip inside the ridge -->
-    <text x="44" y="256" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.6" opacity="0.88">SHIPPING FOR 65,000+ USERS  ·  "YOU CAN JUST MAKE THINGS."</text>
-    <text x="856" y="256" text-anchor="end" fill="#95a0da" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4" opacity="0.9">JASON.ZHANGJIAYU.COM ↗</text>
+    <!-- Bottom bar inside the dark ridge (high contrast) -->
+    <text x="44" y="256" fill="#cfccbb" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4" opacity="0.95">SHIPPING FOR 65,000+ USERS  ·  "YOU CAN JUST MAKE THINGS."</text>
+    <text x="856" y="256" text-anchor="end" fill="#eeebe2" font-family="'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2" opacity="0.95">JASON.ZHANGJIAYU.COM ↗</text>
   </g>
 
   <!-- Card border -->
