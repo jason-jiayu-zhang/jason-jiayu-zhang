@@ -40,7 +40,6 @@
 
     <!-- 365-Day Heatmap Cells -->
     <g>
-      <rect x="59.1" y="112.0" width="11.8" height="11.8" rx="2.4" fill="#282d49"><title>2025-12-23: 0 edits</title></rect>
       <rect x="59.1" y="127.0" width="11.8" height="11.8" rx="2.4" fill="#282d49"><title>2025-12-24: 0 edits</title></rect>
       <rect x="59.1" y="142.0" width="11.8" height="11.8" rx="2.4" fill="#282d49"><title>2025-12-25: 0 edits</title></rect>
       <rect x="59.1" y="157.0" width="11.8" height="11.8" rx="2.4" fill="#282d49"><title>2025-12-26: 0 edits</title></rect>
@@ -405,6 +404,7 @@
       <rect x="839.1" y="82.0" width="11.8" height="11.8" rx="2.4" fill="#282d49"><title>2026-12-20: 0 edits</title></rect>
       <rect x="839.1" y="97.0" width="11.8" height="11.8" rx="2.4" fill="#282d49"><title>2026-12-21: 0 edits</title></rect>
       <rect x="839.1" y="112.0" width="11.8" height="11.8" rx="2.4" fill="#282d49"><title>2026-12-22: 0 edits</title></rect>
+      <rect x="839.1" y="127.0" width="11.8" height="11.8" rx="2.4" fill="#282d49"><title>2026-12-23: 0 edits</title></rect>
     </g>
 
     <!-- Footer & legend -->
